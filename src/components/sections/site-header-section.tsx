@@ -11,7 +11,7 @@ export function SiteHeaderSection() {
   const brandRest = brandWords.slice(1).join(" ");
 
   return (
-    <header className="sticky top-0 z-50 border-b border-stone-800/70 bg-stone-950/85 backdrop-blur-xl backdrop-saturate-150">
+    <header className="sticky top-0 z-50 min-w-0 border-b border-stone-800/70 bg-stone-950/85 backdrop-blur-xl backdrop-saturate-150 pt-[env(safe-area-inset-top,0px)]">
       <Container className="flex h-16 min-w-0 items-center justify-between gap-2 sm:gap-4 sm:h-[4.25rem]">
         <a
           href={`#${site.anchors.top}`}
@@ -52,7 +52,7 @@ export function SiteHeaderSection() {
           placement="menu"
           label={header.cta}
           ariaLabel={header.whatsappAriaLabel}
-          className="max-w-[min(12.5rem,42vw)] !min-h-11 shrink-0 !px-2 !py-2 !text-[0.6875rem] !leading-tight sm:!max-w-none sm:!min-h-[3.25rem] sm:!px-4 sm:!text-sm"
+          className="max-w-[min(12.5rem,42%)] !min-h-11 min-w-0 shrink-0 !px-2 !py-2 !text-[0.6875rem] !leading-tight sm:!max-w-none sm:!min-h-[3.25rem] sm:!px-4 sm:!text-sm"
         />
       </Container>
     </header>

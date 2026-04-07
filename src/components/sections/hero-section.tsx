@@ -95,13 +95,13 @@ export function HeroSection() {
         <div className="mx-auto w-full min-w-0 max-w-md lg:col-start-2 lg:row-start-1 lg:mx-0 lg:max-w-none">
           <SectionImageFrame
             overlay="medium"
-            className="aspect-[4/5] max-h-[min(88vw,22rem)] shadow-[0_28px_64px_-32px_rgba(0,0,0,0.75)] sm:max-h-[min(85vw,26rem)] lg:aspect-[3/4] lg:max-h-[min(80vh,34rem)] xl:max-h-[min(86vh,36rem)]"
+            className="aspect-[4/5] max-h-[22rem] shadow-[0_28px_64px_-32px_rgba(0,0,0,0.75)] sm:max-h-[26rem] lg:aspect-[3/4] lg:max-h-[min(80dvh,34rem)] xl:max-h-[min(86dvh,36rem)]"
           >
             <Image
               src={landingImages.hero.src}
               alt={landingImages.hero.alt}
               fill
-              sizes="(max-width: 1024px) calc(100vw - 2rem), 36vw"
+              sizes="(max-width: 1024px) 92vw, 36vw"
               priority
               quality={80}
               className="max-w-full object-cover object-[center_30%]"

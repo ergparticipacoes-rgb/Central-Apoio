@@ -51,7 +51,7 @@ export function PositioningSection() {
                 src={landingImages.positioning.src}
                 alt={landingImages.positioning.alt}
                 fill
-                sizes="(max-width: 1024px) calc(100vw - 2rem), 40vw"
+                sizes="(max-width: 1024px) 92vw, 40vw"
                 loading="lazy"
                 quality={80}
                 className="max-w-full object-cover object-center"

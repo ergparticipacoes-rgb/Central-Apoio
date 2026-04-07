@@ -31,7 +31,8 @@ export function FloatingWhatsAppButton() {
       title="Falar agora"
       aria-label="Falar com a Central Vida Nova no WhatsApp agora"
       className={cn(
-        "fixed bottom-5 right-5 z-[95] flex h-[4.25rem] w-[4.25rem] items-center justify-center rounded-full sm:bottom-6 sm:right-6 sm:h-14 sm:w-14",
+        "fixed z-[95] flex h-[4.25rem] w-[4.25rem] shrink-0 items-center justify-center rounded-full sm:h-14 sm:w-14",
+        "bottom-[max(1.25rem,env(safe-area-inset-bottom,0px))] right-[max(1.25rem,env(safe-area-inset-right,0px))] sm:bottom-[max(1.5rem,env(safe-area-inset-bottom,0px))] sm:right-[max(1.5rem,env(safe-area-inset-right,0px))]",
         "bg-[#25D366] text-white shadow-[0_8px_28px_-6px_rgba(0,0,0,0.55)] ring-2 ring-black/10",
         "motion-safe:animate-[float-wa-in_0.45s_ease-out_both]",
         "transition-transform duration-300 hover:scale-105 hover:shadow-lg active:scale-[0.97]",

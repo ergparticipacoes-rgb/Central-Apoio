@@ -25,6 +25,8 @@ export const viewport: Viewport = {
   themeColor: "#090807",
   width: "device-width",
   initialScale: 1,
+  /** Habilita env(safe-area-inset-*) no iOS (notch / home indicator) */
+  viewportFit: "cover",
 };
 
 export const metadata: Metadata = {
@@ -86,7 +88,7 @@ export default function RootLayout({
       lang="pt-BR"
       className={`${dmSans.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="flex min-h-full min-w-0 flex-col bg-stone-950 pb-24 font-sans text-stone-100 sm:pb-20">
+      <body className="flex min-h-full min-w-0 flex-col bg-stone-950 pb-[calc(6rem+env(safe-area-inset-bottom,0px))] font-sans text-stone-100 sm:pb-[calc(5rem+env(safe-area-inset-bottom,0px))]">
         <JsonLd />
         <SkipLink />
         <ThirdPartyScripts />
