@@ -1,0 +1,14 @@
+Imagens de arquivo (Unsplash License — uso livre com boas práticas de atribuição).
+
+Arquivos incluídos neste projeto:
+- hero-family.jpg
+- support.jpg
+- calm-environment.jpg
+
+Identificadores de origem (Unsplash):
+- photo-1511895426328-dc8714191300
+- photo-1524504388940-b1c1722653e1
+- photo-1552664730-d307ca884978
+
+Substitua por fotografia própria ou licenciada quando disponível; atualize
+src/constants/images.ts se alterar nomes ou caminhos.
