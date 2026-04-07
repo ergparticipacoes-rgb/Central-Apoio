@@ -40,7 +40,7 @@ export function FooterDisclaimer() {
                   className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-500/70"
                   aria-hidden
                 />
-                <span>{line}</span>
+                <span className="min-w-0 break-words">{line}</span>
               </li>
             ))}
           </ul>

@@ -32,10 +32,10 @@ export function WarningSignalsSection() {
             src={landingImages.alertSigns.src}
             alt={landingImages.alertSigns.alt}
             fill
-            sizes="(max-width: 1024px) 100vw, 48rem"
+            sizes="(max-width: 1024px) calc(100vw - 2rem), 48rem"
             loading="lazy"
             quality={78}
-            className="object-cover object-[center_25%]"
+            className="max-w-full object-cover object-[center_25%]"
           />
         </SectionImageFrame>
       </div>

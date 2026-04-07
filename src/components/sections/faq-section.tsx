@@ -30,8 +30,8 @@ export function FAQSection() {
             key={item.q}
             className="group px-4 py-3.5 sm:px-7 sm:py-5 [&_summary::-webkit-details-marker]:hidden"
           >
-            <summary className="group flex cursor-pointer list-none items-start justify-between gap-3 rounded-xl px-1 py-0.5 text-left transition-colors duration-200 hover:bg-stone-900/35">
-              <h3 className="text-base font-bold leading-snug text-stone-50 transition-colors group-hover:text-stone-50 group-open:text-amber-100/95 sm:leading-snug">
+            <summary className="group flex min-w-0 cursor-pointer list-none items-start justify-between gap-3 rounded-xl px-1 py-0.5 text-left transition-colors duration-200 hover:bg-stone-900/35">
+              <h3 className="min-w-0 flex-1 break-words text-base font-bold leading-snug text-stone-50 transition-colors group-hover:text-stone-50 group-open:text-amber-100/95 sm:leading-snug">
                 {item.q}
               </h3>
               <span
@@ -41,7 +41,7 @@ export function FAQSection() {
                 +
               </span>
             </summary>
-            <p className="mt-3 pb-0.5 text-base leading-relaxed text-stone-200">
+            <p className="mt-3 break-words pb-0.5 text-base leading-relaxed text-stone-200">
               {item.a}
             </p>
           </details>

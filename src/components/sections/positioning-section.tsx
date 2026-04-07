@@ -18,7 +18,7 @@ export function PositioningSection() {
         interactive={false}
         className="rounded-3xl border-stone-800/80 bg-gradient-to-br from-stone-900/40 via-stone-950 to-stone-950 p-7 shadow-[0_24px_56px_-28px_rgba(0,0,0,0.82)] sm:p-8 lg:p-10"
       >
-        <div className="grid gap-8 lg:grid-cols-2 lg:items-center lg:gap-10 xl:gap-12">
+        <div className="grid min-w-0 gap-8 lg:grid-cols-2 lg:items-center lg:gap-10 xl:gap-12">
           <div className="order-1 min-w-0 lg:order-2">
             <SectionHeading
               eyebrow={positioning.eyebrow}
@@ -42,7 +42,7 @@ export function PositioningSection() {
               </p>
             </div>
           </div>
-          <div className="order-2 lg:order-1">
+          <div className="order-2 min-w-0 lg:order-1">
             <SectionImageFrame
               overlay="medium"
               className="aspect-[4/3] w-full lg:aspect-[5/6] lg:max-h-[28rem]"
@@ -51,10 +51,10 @@ export function PositioningSection() {
                 src={landingImages.positioning.src}
                 alt={landingImages.positioning.alt}
                 fill
-                sizes="(max-width: 1024px) 100vw, 40vw"
+                sizes="(max-width: 1024px) calc(100vw - 2rem), 40vw"
                 loading="lazy"
                 quality={80}
-                className="object-cover object-center"
+                className="max-w-full object-cover object-center"
               />
             </SectionImageFrame>
           </div>

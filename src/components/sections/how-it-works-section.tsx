@@ -51,7 +51,7 @@ export function HowItWorksSection() {
             placement="como-funciona"
             label={howItWorks.blockCta}
             ariaLabel={`${howItWorks.blockCta}. Abre o WhatsApp da Central Vida Nova em nova aba.`}
-            className="w-full justify-center sm:w-auto sm:min-w-[280px]"
+            className="w-full max-w-full justify-center sm:w-auto"
           />
           <p className="mt-3 text-center text-xs font-medium text-stone-400 sm:text-sm">
             {howItWorks.blockCtaMicrocopy}

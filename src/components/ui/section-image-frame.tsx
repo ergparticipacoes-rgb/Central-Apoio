@@ -25,7 +25,7 @@ export function SectionImageFrame({
   return (
     <div
       className={cn(
-        "relative overflow-hidden rounded-3xl ring-1 ring-stone-700/45 shadow-[0_24px_56px_-28px_rgba(0,0,0,0.75)]",
+        "relative w-full max-w-full overflow-hidden rounded-3xl ring-1 ring-stone-700/45 shadow-[0_24px_56px_-28px_rgba(0,0,0,0.75)]",
         className,
       )}
     >

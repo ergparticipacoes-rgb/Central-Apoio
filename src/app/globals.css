@@ -35,6 +35,14 @@ body {
   font-size: 1rem;
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  min-width: 0;
+}
+
+/* next/image (fill) usa data-nimg — não forçar height:auto nelas */
+img:not([data-nimg]),
+video {
+  max-width: 100%;
+  height: auto;
 }
 
 /* Conteúdo só para leitores de tela */

@@ -25,7 +25,7 @@ export function FinalCTASection() {
             aria-hidden
             className="pointer-events-none absolute bottom-0 left-0 h-px w-full bg-gradient-to-r from-transparent via-amber-500/20 to-transparent"
           />
-          <div className="relative max-w-2xl">
+          <div className="relative min-w-0 max-w-2xl">
             <SectionBadge className="!mb-0 !text-[11px] !normal-case !tracking-[0.24em] text-amber-400/95 sm:!text-xs">
               {finalCta.eyebrow}
             </SectionBadge>
@@ -43,7 +43,7 @@ export function FinalCTASection() {
                 placement="cta-final"
                 label={finalCta.primary}
                 ariaLabel={`${finalCta.primary}. Abre o WhatsApp da Central Vida Nova em nova aba.`}
-                className="w-full justify-center !min-h-[3.25rem] !text-base sm:w-auto sm:min-w-[260px]"
+                className="w-full max-w-full justify-center !min-h-[3.25rem] !text-base sm:w-auto"
               />
               <p className="mt-3 text-sm text-stone-400">{finalCta.primaryMicrocopy}</p>
             </div>

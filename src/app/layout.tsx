@@ -86,7 +86,7 @@ export default function RootLayout({
       lang="pt-BR"
       className={`${dmSans.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-stone-950 pb-24 font-sans text-stone-100 sm:pb-20">
+      <body className="flex min-h-full min-w-0 flex-col bg-stone-950 pb-24 font-sans text-stone-100 sm:pb-20">
         <JsonLd />
         <SkipLink />
         <ThirdPartyScripts />

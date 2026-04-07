@@ -16,7 +16,7 @@ export function TrustBar() {
       <SectionViewTracker section="trust_bar" elementId={confidenceStrip.id} />
 
       <header className="mx-auto mb-10 max-w-3xl text-center sm:mb-12 lg:mb-14">
-        <h2 className="text-balance bg-gradient-to-b from-amber-100 via-amber-200 to-amber-400/95 bg-clip-text pb-0.5 text-[1.375rem] font-bold leading-tight tracking-tight text-transparent sm:text-[1.625rem] sm:leading-snug md:text-[1.875rem] lg:text-[2.25rem] lg:leading-snug">
+        <h2 className="text-balance break-words bg-gradient-to-b from-amber-100 via-amber-200 to-amber-400/95 bg-clip-text pb-0.5 text-[1.375rem] font-bold leading-tight tracking-tight text-transparent sm:text-[1.625rem] sm:leading-snug md:text-[1.875rem] lg:text-[2.25rem] lg:leading-snug">
           {confidenceStrip.title}
         </h2>
         <p className="mx-auto mt-4 max-w-2xl text-pretty text-base leading-relaxed text-stone-200 sm:mt-5 sm:text-[1.0625rem] lg:text-lg">

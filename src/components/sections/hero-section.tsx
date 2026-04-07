@@ -37,20 +37,20 @@ export function HeroSection() {
 
           <h1
             id="hero-heading"
-            className="mt-3 max-w-[min(100%,22rem)] text-balance text-[1.75rem] font-bold leading-[1.12] tracking-tight text-stone-50 sm:mt-4 sm:max-w-[min(100%,26rem)] sm:text-[2rem] sm:leading-[1.1] md:max-w-2xl md:text-[2.375rem] md:leading-[1.08] lg:mt-5 lg:max-w-xl lg:text-[2.75rem] xl:max-w-2xl xl:text-[3rem] 2xl:text-[3.5rem] 2xl:leading-[1.06]"
+            className="mt-3 max-w-[min(100%,22rem)] text-balance break-words text-[1.75rem] font-bold leading-[1.12] tracking-tight text-stone-50 sm:mt-4 sm:max-w-[min(100%,26rem)] sm:text-[2rem] sm:leading-[1.1] md:max-w-2xl md:text-[2.375rem] md:leading-[1.08] lg:mt-5 lg:max-w-xl lg:text-[2.75rem] xl:max-w-2xl xl:text-[3rem] 2xl:text-[3.5rem] 2xl:leading-[1.06]"
           >
             {hero.title}
           </h1>
 
-          <p className="mt-3 max-w-[42rem] text-base leading-relaxed text-stone-200 sm:mt-4 sm:text-[1.0625rem] lg:mt-5 lg:text-lg lg:leading-relaxed">
+          <p className="mt-3 max-w-[42rem] break-words text-base leading-relaxed text-stone-200 sm:mt-4 sm:text-[1.0625rem] lg:mt-5 lg:text-lg lg:leading-relaxed">
             {hero.subtitle}
           </p>
 
-          <p className="mt-4 max-w-[40rem] text-base font-medium leading-snug text-stone-100 sm:mt-5 lg:text-[1.0625rem] lg:leading-relaxed">
+          <p className="mt-4 max-w-[40rem] break-words text-base font-medium leading-snug text-stone-100 sm:mt-5 lg:text-[1.0625rem] lg:leading-relaxed">
             {hero.definitionLine}
           </p>
 
-          <p className="mt-4 max-w-[40rem] border-l-[3px] border-amber-500/50 bg-amber-500/[0.06] py-2 pl-3.5 text-sm font-semibold leading-relaxed text-amber-50 sm:mt-5 sm:pl-4 sm:text-base">
+          <p className="mt-4 max-w-[40rem] break-words border-l-[3px] border-amber-500/50 bg-amber-500/[0.06] py-2 pl-3.5 text-sm font-semibold leading-relaxed text-amber-50 sm:mt-5 sm:pl-4 sm:text-base">
             {hero.conversionLine}
           </p>
 
@@ -101,10 +101,10 @@ export function HeroSection() {
               src={landingImages.hero.src}
               alt={landingImages.hero.alt}
               fill
-              sizes="(max-width: 1024px) 92vw, 36vw"
+              sizes="(max-width: 1024px) calc(100vw - 2rem), 36vw"
               priority
               quality={80}
-              className="object-cover object-[center_30%]"
+              className="max-w-full object-cover object-[center_30%]"
             />
           </SectionImageFrame>
         </div>

@@ -12,13 +12,13 @@ export function SiteHeaderSection() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-stone-800/70 bg-stone-950/85 backdrop-blur-xl backdrop-saturate-150">
-      <Container className="flex h-16 items-center justify-between gap-4 sm:h-[4.25rem]">
+      <Container className="flex h-16 min-w-0 items-center justify-between gap-2 sm:gap-4 sm:h-[4.25rem]">
         <a
           href={`#${site.anchors.top}`}
-          className="group flex shrink-0 flex-col leading-tight transition duration-300 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
+          className="group flex min-w-0 flex-1 flex-col leading-tight transition duration-300 hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-400"
           aria-label={`${brand.shortName}, ${brand.tagline}. Ir ao início da página`}
         >
-          <span className="whitespace-nowrap text-lg font-bold leading-tight tracking-wide transition duration-300 sm:text-xl lg:text-2xl">
+          <span className="min-w-0 truncate text-base font-bold leading-tight tracking-wide transition duration-300 sm:whitespace-nowrap sm:text-xl lg:text-2xl">
             <span className="text-white transition duration-300 group-hover:text-stone-50">
               {brandFirst}
               {brandRest ? "\u00A0" : null}
@@ -29,7 +29,7 @@ export function SiteHeaderSection() {
               </span>
             ) : null}
           </span>
-          <span className="text-[10px] font-medium uppercase tracking-[0.18em] text-stone-500 sm:text-[11px]">
+          <span className="line-clamp-2 text-[10px] font-medium uppercase tracking-[0.18em] text-stone-500 sm:line-clamp-none sm:text-[11px]">
             {brand.tagline}
           </span>
         </a>
@@ -52,7 +52,7 @@ export function SiteHeaderSection() {
           placement="menu"
           label={header.cta}
           ariaLabel={header.whatsappAriaLabel}
-          className="!min-h-11 max-w-[11rem] shrink-0 !px-2.5 !py-2 !text-[0.7rem] !leading-tight sm:!max-w-none sm:!min-h-[3.25rem] sm:!px-4 sm:!text-sm"
+          className="max-w-[min(12.5rem,42vw)] !min-h-11 shrink-0 !px-2 !py-2 !text-[0.6875rem] !leading-tight sm:!max-w-none sm:!min-h-[3.25rem] sm:!px-4 sm:!text-sm"
         />
       </Container>
     </header>
